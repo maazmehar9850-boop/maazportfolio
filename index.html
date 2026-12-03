@@ -27,8 +27,8 @@
           colors: {
             deep: '#000000',
             ink: '#0a0a0a',
-            accent: '#d4d4d4',
-            accent2: '#a3a3a3',
+            accent: '#ff6900',
+            accent2: '#fda256',
             navy: '#141414',
           },
         },
@@ -37,11 +37,11 @@
   </script>
   <style>
     :root {
-      --accent: #d4d4d4;
-      --accent-soft: #f5f5f5;
-      --accent-deep: #737373;
-      --orange: #f97316;
-      --orange-soft: #fb923c;
+      --accent: #ff6900;
+      --accent-soft: #fda256;
+      --accent-deep: #cc5500;
+      --orange: #ff6900;
+      --orange-soft: #fda256;
     }
     body {
       font-family: 'Outfit', sans-serif;
@@ -65,7 +65,7 @@
       font-weight: 600;
       letter-spacing: 0.28em;
       text-transform: uppercase;
-      color: #fb923c;
+      color: #ff6900;
     }
     .section-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
@@ -104,8 +104,8 @@
       z-index: -2;
       background:
         radial-gradient(ellipse 65% 45% at 8% 12%, rgba(120, 120, 120, 0.16), transparent 58%),
-        radial-gradient(ellipse 50% 40% at 92% 8%, rgba(249, 115, 22, 0.12), transparent 52%),
-        radial-gradient(ellipse 45% 35% at 50% 100%, rgba(249, 115, 22, 0.08), transparent 60%),
+        radial-gradient(ellipse 50% 40% at 92% 8%, rgba(255, 105, 0, 0.14), transparent 52%),
+        radial-gradient(ellipse 45% 35% at 50% 100%, rgba(253, 162, 86, 0.12), transparent 60%),
         radial-gradient(ellipse 50% 45% at 70% 95%, rgba(0, 0, 0, 0.95), transparent 55%),
         linear-gradient(165deg, #000000 0%, #0a0a0a 40%, #111111 100%);
     }
@@ -206,7 +206,7 @@
       color: #52525b;
     }
     .section-light .section-kicker {
-      color: #ea580c;
+      color: #ff6900;
     }
     .section-light .glass-light {
       background: #ffffff;
@@ -214,11 +214,11 @@
       box-shadow: 0 18px 40px rgba(24, 24, 27, 0.08);
     }
     .section-light .glass-light.card-glow:hover {
-      border-color: rgba(249, 115, 22, 0.45);
+      border-color: rgba(255, 105, 0, 0.45);
       background: #ffffff;
       box-shadow:
         calc((var(--mx-n, 0.5) - 0.5) * 24px) calc((var(--my-n, 0.5) - 0.5) * 24px) 36px rgba(255, 255, 255, 0.55),
-        0 0 28px rgba(249, 115, 22, 0.28),
+        0 0 28px rgba(255, 105, 0, 0.30),
         0 0 0 1px rgba(255, 255, 255, 0.8),
         0 18px 40px rgba(24, 24, 27, 0.12);
     }
@@ -226,7 +226,7 @@
       background: radial-gradient(
         160px circle at var(--mx, 50%) var(--my, 50%),
         rgba(255, 255, 255, 0.98),
-        rgba(249, 115, 22, 0.5) 30%,
+        rgba(253, 162, 86, 0.55) 30%,
         transparent 58%
       );
     }
@@ -245,19 +245,19 @@
       50% { border-radius: 58% 42% 38% 62% / 48% 56% 44% 52%; }
     }
     .gradient-text {
-      background: linear-gradient(120deg, #ffffff 8%, #d4d4d4 48%, #a3a3a3 100%);
+      background: linear-gradient(120deg, #ffffff 10%, #fda256 48%, #ff6900 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #e5e5e5, #a3a3a3);
-      color: #0a0a0a;
+      background: linear-gradient(135deg, #ff6900, #cc5500);
+      color: #ffffff;
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
     }
     .btn-primary:hover {
       filter: brightness(1.08);
-      box-shadow: 0 0 22px rgba(255,255,255,.3), 0 0 28px rgba(249,115,22,.35), 0 12px 28px rgba(0,0,0,.55);
+      box-shadow: 0 0 22px rgba(255,255,255,.3), 0 0 28px rgba(255,105,0,.38), 0 12px 28px rgba(0,0,0,.55);
     }
     .nav-scrolled {
       background: rgba(0,0,0,.9);
@@ -324,7 +324,7 @@
       background: radial-gradient(
         160px circle at var(--mx) var(--my),
         rgba(255, 255, 255, 0.98),
-        rgba(249, 115, 22, 0.55) 30%,
+        rgba(255, 105, 0, 0.55) 30%,
         transparent 58%
       );
       -webkit-mask:
@@ -352,7 +352,7 @@
       box-shadow:
         calc((var(--mx-n) - 0.5) * 28px) calc((var(--my-n) - 0.5) * 28px) 40px rgba(255, 255, 255, 0.22),
         0 0 28px rgba(255, 255, 255, 0.16),
-        0 0 36px rgba(249, 115, 22, 0.28),
+        0 0 36px rgba(255, 105, 0, 0.30),
         0 24px 60px rgba(0, 0, 0, 0.55);
     }
     .card-glow:hover::before { opacity: 1; }
@@ -384,7 +384,7 @@
       background: radial-gradient(
         180px circle at var(--mx) var(--my),
         #ffffff 0%,
-        #fb923c 34%,
+        #fda256 34%,
         transparent 62%
       );
       -webkit-mask:
@@ -402,7 +402,7 @@
       border-color: rgba(255, 255, 255, 0.9) !important;
       box-shadow:
         calc((var(--mx-n) - 0.5) * 36px) calc((var(--my-n) - 0.5) * 36px) 48px rgba(255, 255, 255, 0.28),
-        0 0 34px rgba(249, 115, 22, 0.35),
+        0 0 34px rgba(255, 105, 0, 0.35),
         0 0 0 1px rgba(255, 255, 255, 0.55),
         0 22px 45px rgba(0, 0, 0, 0.55);
     }
@@ -449,7 +449,7 @@
     }
     .project-card:hover {
       border-color: rgba(255, 255, 255, 0.45);
-      box-shadow: 0 0 28px rgba(255,255,255,.14), 0 0 34px rgba(249,115,22,.28), 0 18px 40px rgba(0,0,0,.45);
+      box-shadow: 0 0 28px rgba(255,255,255,.14), 0 0 34px rgba(255,105,0,.32), 0 18px 40px rgba(0,0,0,.45);
     }
     .project-card-media {
       position: relative;
@@ -499,7 +499,7 @@
       width: 0.35rem;
       height: 0.35rem;
       border-radius: 50%;
-      background: #f97316;
+      background: #ff6900;
     }
     .project-tech {
       display: flex;
@@ -567,7 +567,7 @@
   <!-- Hero -->
   <section id="home" class="min-h-screen grid place-items-center relative overflow-hidden pt-28 pb-20 px-4">
     <div class="hero-glow absolute w-[420px] h-[420px] rounded-full blur-[90px] opacity-25 bg-[#404040] top-[10%] -left-[5%] pointer-events-none"></div>
-    <div class="hero-glow two absolute w-[380px] h-[380px] rounded-full blur-[100px] opacity-20 bg-[#f97316] bottom-[5%] -right-[8%] pointer-events-none"></div>
+    <div class="hero-glow two absolute w-[380px] h-[380px] rounded-full blur-[100px] opacity-20 bg-[#ff6900] bottom-[5%] -right-[8%] pointer-events-none"></div>
     <div class="max-w-6xl w-full grid lg:grid-cols-[1.15fr_0.85fr] gap-12 items-center">
       <div data-aos="fade-right">
         <p class="section-kicker text-accent2 mb-4 tracking-[0.32em]">Open to Work</p>
@@ -869,7 +869,7 @@
 
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script>
-    const ASSET_VERSION = '20261203j';
+    const ASSET_VERSION = '20261203k';
     const asset = (file) => `./${file.replace(/^\.\//, '')}?v=${ASSET_VERSION}`;
     const CONTACT_CONFIG = { url: '/api/contact' };
 
@@ -1006,7 +1006,7 @@
         ? `<a href="${p.liveUrl}" target="_blank" rel="noopener" class="project-card-media block" title="Open live demo"><img src="${imgSrc}" alt="${p.imageAlt}" loading="eager" decoding="async" onerror="this.style.background='#222'; this.alt='Preview unavailable';" /></a>`
         : `<div class="project-card-media"><img src="${imgSrc}" alt="${p.imageAlt}" loading="eager" decoding="async" onerror="this.style.background='#222'; this.alt='Preview unavailable';" /></div>`;
       const badge = p.badge
-        ? `<span class="inline-flex items-center px-2.5 py-1 rounded-md text-[0.68rem] font-semibold tracking-[0.14em] uppercase bg-orange-500/15 border border-orange-400/40 text-orange-300 mb-3">${p.badge}</span>`
+        ? `<span class="inline-flex items-center px-2.5 py-1 rounded-md text-[0.68rem] font-semibold tracking-[0.14em] uppercase bg-[#ff6900]/15 border border-[#fda256]/45 text-[#fda256] mb-3">${p.badge}</span>`
         : '';
       const points = (p.points || []).map(item => `<li>${item}</li>`).join('');
       const actions = [actionButton(p.liveUrl, 'Live Demo', 'fas fa-arrow-up-right-from-square', true), actionButton(p.githubUrl, 'GitHub', 'fab fa-github')].filter(Boolean).join('');
