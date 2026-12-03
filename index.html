@@ -381,16 +381,17 @@
       flex-direction: column;
       height: 100%;
       overflow: hidden;
-      border-radius: 1.5rem;
-      background: linear-gradient(180deg, rgba(8,18,40,.98), rgba(0,0,0,.95));
-      border: 1px solid rgba(30, 79, 214, 0.22);
+      border-radius: 1.35rem;
+      background: linear-gradient(180deg, rgba(10,18,36,.98), rgba(0,0,0,.96));
+      border: 1px solid rgba(30, 79, 214, 0.18);
       color: #e6ebf5;
-      transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
     }
     .project-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(96, 165, 250, 0.45);
-      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+      transform: translateY(-5px);
+      border-color: rgba(96, 165, 250, 0.4);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.4);
     }
     .project-card-media {
       position: relative;
@@ -468,7 +469,8 @@
         <li><a href="#about" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 transition">About</a></li>
         <li><a href="#skills" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 transition">Skills</a></li>
         <li><a href="#projects" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 transition">Projects</a></li>
-        <li><a href="#services" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 transition">Services</a></li>
+        <li><a href="#internship" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 transition">Internship</a></li>
+        <li><a href="#certificates" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 transition">Certificate</a></li>
         <li><a href="#contact" class="nav-link px-4 py-2 rounded-full text-sm font-semibold btn-primary">Contact</a></li>
       </ul>
     </nav>
@@ -480,16 +482,16 @@
     <div class="hero-glow two absolute w-[380px] h-[380px] rounded-full blur-[100px] opacity-20 bg-[#1e4fd6] bottom-[5%] -right-[8%] pointer-events-none"></div>
     <div class="max-w-6xl w-full grid lg:grid-cols-[1.15fr_0.85fr] gap-12 items-center">
       <div data-aos="fade-right">
-        <p class="section-kicker text-accent2 mb-4 tracking-[0.32em]">Full-Stack Developer</p>
+        <p class="section-kicker text-accent2 mb-4 tracking-[0.32em]">Available for Hire</p>
         <h1 class="font-display font-extrabold text-5xl sm:text-6xl lg:text-[4.75rem] leading-[0.95] tracking-[-0.04em] mb-4">
           <span class="gradient-text block">Maaz</span>
           <span class="gradient-text block">Mehar</span>
         </h1>
         <p class="text-lg sm:text-xl text-white/90 mb-5 font-semibold tracking-tight">
-          Full-Stack MERN Developer <span class="text-white/35 font-normal">|</span> Web Designer
+          Full-Stack MERN Developer <span class="text-white/35 font-normal">|</span> Frontend Intern @ LabNex
         </p>
         <p class="text-white/65 max-w-xl mb-8 text-base sm:text-lg leading-relaxed">
-          I build modern, responsive, and scalable web applications using React, Node.js, Express.js, and MongoDB. I focus on clean UI, smooth user experiences, and practical solutions for real-world businesses.
+          I build modern, responsive, and scalable web applications using React, Node.js, Express.js, and MongoDB — with live products across education, operations, and e-commerce, plus current frontend internship experience at LabNex.
         </p>
         <div class="flex flex-wrap gap-3">
           <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold btn-primary hover:-translate-y-1 transition"><i class="fas fa-briefcase"></i> View My Projects</a>
@@ -519,10 +521,14 @@
         <div class="glass-light card-glow rounded-3xl p-8 lg:p-10" data-aos="fade-left">
           <p class="section-kicker mb-3">Intro</p>
           <h3 class="card-title text-2xl sm:text-3xl mb-5">Who I Am</h3>
-          <p class="body-copy text-soft mb-4">Hi, I’m <strong class="text-[#0b1220] font-semibold">Maaz Mehar</strong>, a Full-Stack MERN Developer and Web Designer passionate about creating modern, responsive, and user-friendly digital experiences.</p>
-          <p class="body-copy text-soft mb-4">I work with technologies including React, JavaScript, Node.js, Express.js, MongoDB, HTML, CSS, and Tailwind CSS. I enjoy turning ideas into functional web applications with clean interfaces, reliable backend systems, and responsive designs.</p>
-          <p class="body-copy text-soft mb-7">I continuously improve my skills by building real-world projects and exploring modern web development practices.</p>
-          <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold btn-primary hover:-translate-y-1 transition"><i class="fas fa-briefcase"></i> View My Projects</a>
+          <p class="body-copy text-soft mb-4">Hi, I’m <strong class="text-[#0b1220] font-semibold">Maaz Mehar</strong>, a Full-Stack MERN Developer and Web Designer currently working as a <strong class="text-[#0b1220] font-semibold">Frontend Intern at LabNex</strong>, contributing to a Laboratory Information Management System (LIMS) admin portal.</p>
+          <p class="body-copy text-soft mb-4">I have built and deployed real products including Aspira College Website, Qafas360 Prison Management System, and Afia Bakes. My stack includes React, Next.js, JavaScript, Node.js, Express.js, MongoDB, HTML, CSS, and Tailwind CSS.</p>
+          <p class="body-copy text-soft mb-4">I completed a Web Development certification at ITTHUB Institute (Jan 2024 – July 2024) and continue sharpening production frontend skills through internship work and live client-facing projects.</p>
+          <p class="body-copy text-soft mb-7">I’m looking for full-time or freelance opportunities where I can ship clean UI, reliable APIs, and practical business solutions.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold btn-primary hover:-translate-y-1 transition"><i class="fas fa-briefcase"></i> View Projects</a>
+            <a href="#internship" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold border border-[rgba(30,79,214,.25)] text-[#0b1220] hover:-translate-y-1 transition">LabNex Internship</a>
+          </div>
         </div>
       </div>
     </div>
@@ -546,9 +552,62 @@
       <div class="text-center mb-14" data-aos="fade-up">
         <p class="section-kicker">Work</p>
         <h2 class="section-title text-3xl sm:text-4xl md:text-[2.75rem] mb-3">Featured Projects</h2>
-        <p class="section-lead text-soft">Selected work that shows how I approach product UI, APIs, and real-world workflows.</p>
+        <p class="section-lead text-soft">Selected full-stack products and live deployments that show how I design, build, and ship real applications.</p>
       </div>
       <div id="projectsGrid" class="grid md:grid-cols-2 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section id="internship" class="py-24 px-4 section-blue">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="section-kicker">Internship</p>
+        <h2 class="section-title text-3xl sm:text-4xl md:text-[2.75rem] mb-3 text-white">LabNex Internship</h2>
+        <p class="section-lead text-white/65">Hands-on experience building production-facing admin interfaces for a Laboratory Information Management System.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-6 items-stretch" data-aos="fade-up">
+        <div class="rounded-3xl overflow-hidden border border-white/10 bg-black/30">
+          <img src="labnex-dashboard.jpg?v=20261203a" alt="LabNex Admin Portal dashboard overview" class="w-full h-full object-cover object-top min-h-[260px]" loading="lazy" />
+        </div>
+        <div class="glass rounded-3xl p-8 lg:p-9">
+          <p class="section-kicker mb-3">Current Role</p>
+          <h3 class="card-title text-2xl sm:text-3xl text-white mb-3">Frontend Intern — LabNex LIMS</h3>
+          <p class="body-copy text-white/65 mb-5">At LabNex I’m working on the Admin Portal frontend for a Laboratory Information Management System. The product helps labs manage operations, staff workflows, and reporting through a modern web interface.</p>
+          <ul class="space-y-3 mb-6 text-white/75 text-sm sm:text-[0.95rem]">
+            <li class="flex gap-3"><span class="text-accent mt-1"><i class="fas fa-check"></i></span><span>Developing and polishing admin dashboard screens for operational visibility and daily lab workflows.</span></li>
+            <li class="flex gap-3"><span class="text-accent mt-1"><i class="fas fa-check"></i></span><span>Building reusable React/Next.js UI components with a focus on clarity, responsiveness, and production quality.</span></li>
+            <li class="flex gap-3"><span class="text-accent mt-1"><i class="fas fa-check"></i></span><span>Collaborating across admin/staff portal modules in a multi-service LIMS architecture.</span></li>
+            <li class="flex gap-3"><span class="text-accent mt-1"><i class="fas fa-check"></i></span><span>Improving real product UX used in healthcare/lab operations rather than demo-only projects.</span></li>
+          </ul>
+          <div class="project-tech mb-0">
+            <span>Next.js</span><span>React</span><span>Admin Dashboards</span><span>LIMS</span><span>Frontend Internship</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certificates" class="py-24 px-4 section-light">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="section-kicker">Credentials</p>
+        <h2 class="section-title text-3xl sm:text-4xl md:text-[2.75rem] mb-3">Certificate</h2>
+        <p class="section-lead text-soft">Formal training that supports my full-stack development foundation.</p>
+      </div>
+      <div class="max-w-3xl mx-auto" data-aos="fade-up">
+        <article class="glass-light card-glow rounded-3xl overflow-hidden">
+          <a href="certificate-itthub.png" target="_blank" rel="noopener" class="block bg-[#eef1f4]">
+            <img src="certificate-itthub.png?v=20261203d" alt="ITTHUB Certificate of Achievement in Web Development awarded to Maaz Bin Haseeb" class="w-full h-auto" loading="lazy" />
+          </a>
+          <div class="p-6 sm:p-8">
+            <h3 class="card-title text-xl sm:text-2xl mb-2">Web Development — ITTHUB</h3>
+            <p class="body-copy text-soft mb-3">Certificate of Achievement for successfully completing the Web Development program at ITTHUB Institute, Gujrat, Pakistan.</p>
+            <p class="text-sm font-semibold text-accent tracking-wide">Jan 2024 — July 2024</p>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -591,24 +650,24 @@
       <div class="text-center mb-14" data-aos="fade-up">
         <p class="section-kicker">Highlights</p>
         <h2 class="section-title text-3xl sm:text-4xl md:text-[2.75rem] mb-3">What I Focus On</h2>
-        <p class="section-lead text-soft">Credible strengths that reflect how I work — without inflated claims.</p>
+        <p class="section-lead text-soft">A clear snapshot of how I work across freelance projects, deployments, and internship experience.</p>
       </div>
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
-          <h3 class="font-display text-3xl sm:text-4xl text-accent font-bold tracking-tight">15+</h3>
-          <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Projects</p>
+          <h3 class="font-display text-3xl sm:text-4xl text-accent font-bold tracking-tight">4</h3>
+          <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Featured Projects</p>
         </div>
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
           <h3 class="card-title text-lg sm:text-xl text-[#0b1220] mt-1">MERN Stack</h3>
           <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Development</p>
         </div>
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
-          <h3 class="card-title text-lg sm:text-xl text-[#0b1220] mt-1">Responsive</h3>
-          <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Web Apps</p>
+          <h3 class="card-title text-lg sm:text-xl text-[#0b1220] mt-1">LabNex</h3>
+          <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Internship</p>
         </div>
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
-          <h3 class="card-title text-lg sm:text-xl text-[#0b1220] mt-1">Continuous</h3>
-          <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Learning</p>
+          <h3 class="card-title text-lg sm:text-xl text-[#0b1220] mt-1">ITTHUB</h3>
+          <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Certified</p>
         </div>
       </div>
     </div>
@@ -680,7 +739,8 @@
           <p><a href="#about" class="hover:text-accent transition">About</a></p>
           <p><a href="#skills" class="hover:text-accent transition">Skills</a></p>
           <p><a href="#projects" class="hover:text-accent transition">Projects</a></p>
-          <p><a href="#services" class="hover:text-accent transition">Services</a></p>
+          <p><a href="#internship" class="hover:text-accent transition">Internship</a></p>
+          <p><a href="#certificates" class="hover:text-accent transition">Certificate</a></p>
           <p><a href="#contact" class="hover:text-accent transition">Contact</a></p>
         </div>
       </div>
@@ -701,7 +761,7 @@
 
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script>
-    const ASSET_VERSION = '20260811a';
+    const ASSET_VERSION = '20261203e';
     const asset = (file) => `${file}?v=${ASSET_VERSION}`;
     const CONTACT_CONFIG = { url: '/api/contact' };
 
@@ -715,6 +775,7 @@
           { icon: 'fab fa-react', color: '#61dbfb', name: 'React.js' },
           { icon: 'fas fa-wind', color: '#38bdf8', name: 'Tailwind CSS' },
           { icon: 'fas fa-mobile-screen', color: '#93c5fd', name: 'Responsive Web Design' },
+          { icon: 'fas fa-cube', color: '#ffffff', name: 'Next.js' },
         ],
       },
       {
@@ -759,57 +820,76 @@
       </div>
     `).join('');
 
-    // Only projects with existing screenshots / verified URLs from this repo.
-    // Luxe Watches is omitted — no screenshots or live/GitHub URLs exist in this codebase.
     const projects = [
       {
-        title: 'College Management System',
-        desc: 'A full-stack college management platform designed to streamline student, teacher, course, and administrative management through a centralized web application.',
-        tech: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
-        image: 'cms-preview.png',
-        imageAlt: 'College Management System dashboard and product preview',
+        title: 'Aspira College Website',
+        desc: 'A modern and responsive educational website for Aspira College focused on professional branding, admissions-ready presentation, clear navigation, and an engaging student-facing experience.',
+        tech: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
+        image: 'cms-home.png',
+        imageAlt: 'Aspira College website homepage',
         liveUrl: 'https://cms-maaz.vercel.app',
         githubUrl: 'https://github.com/maazmehar9850-boop/COLLEGE-MANAGEMENT-SYSTEM',
       },
       {
-        title: 'Aspira College Website',
-        desc: 'A modern and responsive educational website focused on professional presentation, intuitive navigation, and an engaging user experience.',
-        tech: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
-        image: 'cms-home.png',
-        imageAlt: 'Aspira College website homepage hero section',
-        liveUrl: 'https://cms-maaz.vercel.app',
-        githubUrl: 'https://github.com/maazmehar9850-boop/COLLEGE-MANAGEMENT-SYSTEM',
+        title: 'Qafas360 — Prison Management System',
+        desc: 'A comprehensive prison management web system for Pakistan designed for structured operations, records handling, and a modern administrative interface.',
+        tech: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
+        image: 'qafas-360.png',
+        imageAlt: 'Qafas360 prison management system screenshot',
+        liveUrl: 'https://qafas-360.vercel.app',
+        githubUrl: '',
+      },
+      {
+        title: 'Afia Bakes',
+        desc: 'A bakery e-commerce website with collection browsing, promotional sections, customer testimonials, and a clean responsive shopping experience for celebration orders.',
+        tech: ['React', 'JavaScript', 'MERN', 'Vercel'],
+        image: 'afia-bakes.png',
+        imageAlt: 'Afia Bakes bakery website homepage',
+        liveUrl: 'https://afia-bakes.vercel.app',
+        githubUrl: '',
+      },
+      {
+        title: 'LabNex Admin Portal',
+        desc: 'Frontend internship project for LabNex LIMS — an admin portal dashboard focused on laboratory operations, staff workflows, KPIs, and reporting visibility.',
+        tech: ['Next.js', 'React', 'Admin UI', 'LIMS'],
+        image: 'labnex-dashboard.jpg',
+        imageAlt: 'LabNex admin portal dashboard',
+        liveUrl: '',
+        githubUrl: '',
+        badge: 'Internship',
       },
     ];
 
     const actionButton = (url, label, icon, primary = false) => {
-      if (!url) {
-        return `<span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold glass btn-disabled" aria-disabled="true"><i class="${icon}"></i> ${label}</span>`;
-      }
+      if (!url) return '';
       const classes = primary
         ? 'inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold btn-primary hover:-translate-y-0.5 transition'
         : 'inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold glass hover:-translate-y-0.5 transition';
       return `<a href="${url}" target="_blank" rel="noopener" class="${classes}"><i class="${icon}"></i> ${label}</a>`;
     };
 
-    document.getElementById('projectsGrid').innerHTML = projects.map(p => `
+    document.getElementById('projectsGrid').innerHTML = projects.map(p => {
+      const media = p.liveUrl
+        ? `<a href="${p.liveUrl}" target="_blank" rel="noopener" class="project-card-media block" title="Open live demo"><img src="${asset(p.image)}" alt="${p.imageAlt}" loading="lazy" decoding="async" /></a>`
+        : `<div class="project-card-media"><img src="${asset(p.image)}" alt="${p.imageAlt}" loading="lazy" decoding="async" /></div>`;
+      const badge = p.badge
+        ? `<span class="inline-flex items-center px-2.5 py-1 rounded-full text-[0.68rem] font-semibold tracking-[0.16em] uppercase bg-accent/15 border border-accent/30 text-accent mb-3">${p.badge}</span>`
+        : '';
+      const actions = [actionButton(p.liveUrl, 'Live Demo', 'fas fa-arrow-up-right-from-square', true), actionButton(p.githubUrl, 'GitHub', 'fab fa-github')].filter(Boolean).join('');
+      return `
       <article class="project-card card-glow" data-aos="fade-up">
-        <a href="${p.liveUrl}" target="_blank" rel="noopener" class="project-card-media block" title="Open live demo">
-          <img src="${asset(p.image)}" alt="${p.imageAlt}" loading="lazy" decoding="async" />
-        </a>
+        ${media}
         <div class="project-card-body">
+          ${badge}
           <h3 class="card-title text-xl sm:text-2xl text-white mb-2">${p.title}</h3>
           <p class="text-white/65 text-sm sm:text-[0.95rem] leading-relaxed">${p.desc}</p>
           <div class="project-tech">
             ${p.tech.map(t => `<span>${t}</span>`).join('')}
           </div>
-          <div class="project-actions">
-            ${actionButton(p.liveUrl, 'Live Demo', 'fas fa-arrow-up-right-from-square', true)}
-            ${actionButton(p.githubUrl, 'GitHub', 'fab fa-github')}
-          </div>
+          <div class="project-actions">${actions || '<span class="text-white/45 text-sm">Private internship project</span>'}</div>
         </div>
-      </article>
-    `).join('');
+      </article>`;
+    }).join('');
 
     AOS.init({ duration: 900, once: true, offset: 60 });
     AOS.refresh();
