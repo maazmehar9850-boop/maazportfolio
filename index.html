@@ -536,6 +536,26 @@
       transition: color .2s ease;
     }
     .contact-link:hover { color: #ffffff; }
+    .cert-frame {
+      padding: 0.75rem;
+      background:
+        linear-gradient(180deg, #fafafa 0%, #f0f0f0 100%);
+    }
+    .cert-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0.75rem;
+      box-shadow: 0 12px 40px rgba(0,0,0,.12);
+      image-rendering: -webkit-optimize-contrast;
+      image-rendering: crisp-edges;
+      -ms-interpolation-mode: nearest-neighbor;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+    }
+    @media (min-width: 768px) {
+      .cert-frame { padding: 1.25rem; }
+    }
   </style>
 </head>
 <body class="overflow-x-hidden">
@@ -704,10 +724,10 @@
         <h2 class="section-title text-3xl sm:text-4xl md:text-[2.75rem] mb-3">Certificate</h2>
         <p class="section-lead text-soft">Training that backs my full-stack foundation.</p>
       </div>
-      <div class="max-w-3xl mx-auto" data-aos="fade-up">
+      <div class="max-w-5xl mx-auto" data-aos="fade-up">
         <article class="glass-light card-glow rounded-3xl overflow-hidden">
-          <a href="certificate-itthub.png" target="_blank" rel="noopener" class="block bg-[#f4f4f5]">
-            <img src="certificate-itthub.png?v=20261203real" alt="ITTHUB Certificate of Achievement in Web Development awarded to Maaz Bin Haseeb" class="w-full h-auto" loading="lazy" />
+          <a href="certificate-itthub.png" target="_blank" rel="noopener" class="cert-frame block bg-[#f4f4f5]">
+            <img src="certificate-itthub.png?v=20261203hd" alt="ITTHUB Certificate of Achievement in Web Development awarded to Maaz Bin Haseeb" class="cert-img w-full h-auto" width="2048" height="1666" loading="eager" decoding="async" />
           </a>
           <div class="p-6 sm:p-8">
             <h3 class="card-title text-xl sm:text-2xl mb-2">Web Development — ITTHUB</h3>
