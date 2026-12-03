@@ -381,57 +381,73 @@
       flex-direction: column;
       height: 100%;
       overflow: hidden;
-      border-radius: 1.35rem;
-      background: linear-gradient(180deg, rgba(10,18,36,.98), rgba(0,0,0,.96));
-      border: 1px solid rgba(30, 79, 214, 0.18);
+      border-radius: 1rem;
+      background: #070b14;
+      border: 1px solid rgba(255,255,255,0.1);
       color: #e6ebf5;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
-      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+      transition: border-color .25s ease;
     }
     .project-card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(96, 165, 250, 0.4);
-      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.4);
+      border-color: rgba(96, 165, 250, 0.35);
     }
     .project-card-media {
       position: relative;
-      aspect-ratio: 16 / 10;
+      max-height: 160px;
       overflow: hidden;
       background: #05080f;
       border-bottom: 1px solid rgba(255,255,255,0.08);
     }
     .project-card-media img {
       width: 100%;
-      height: 100%;
+      height: 160px;
       object-fit: cover;
       object-position: top center;
       display: block;
-      transition: transform .5s ease;
-    }
-    .project-card:hover .project-card-media img {
-      transform: scale(1.03);
     }
     .project-card-body {
       display: flex;
       flex-direction: column;
       flex: 1;
-      padding: 1.35rem 1.4rem 1.5rem;
+      padding: 1.25rem 1.25rem 1.4rem;
+    }
+    .project-points {
+      list-style: none;
+      margin: 0.85rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 0.45rem;
+    }
+    .project-points li {
+      position: relative;
+      padding-left: 1rem;
+      color: rgba(230,235,245,0.72);
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+    .project-points li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 0.35rem;
+      height: 0.35rem;
+      border-radius: 50%;
+      background: #3b82f6;
     }
     .project-tech {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.45rem;
-      margin: 1rem 0 1.25rem;
+      gap: 0.4rem;
+      margin: 1rem 0 1.1rem;
     }
     .project-tech span {
       font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      padding: 0.35rem 0.7rem;
-      border-radius: 999px;
+      font-weight: 500;
+      padding: 0.3rem 0.65rem;
+      border-radius: 0.4rem;
       color: #93c5fd;
-      background: rgba(30, 79, 214, 0.16);
-      border: 1px solid rgba(30, 79, 214, 0.28);
+      background: rgba(30, 79, 214, 0.14);
+      border: 1px solid rgba(30, 79, 214, 0.22);
     }
     .project-actions {
       display: flex;
@@ -523,7 +539,7 @@
           <h3 class="card-title text-2xl sm:text-3xl mb-5">Who I Am</h3>
           <p class="body-copy text-soft mb-4">Hi, I’m <strong class="text-[#0b1220] font-semibold">Maaz Mehar</strong>, a Full-Stack MERN Developer and Web Designer currently working as a <strong class="text-[#0b1220] font-semibold">Frontend Intern at LabNex</strong>, contributing to a Laboratory Information Management System (LIMS) admin portal.</p>
           <p class="body-copy text-soft mb-4">I have built and deployed real products including Aspira College Website, Qafas360 Prison Management System, and Afia Bakes. My stack includes React, Next.js, JavaScript, Node.js, Express.js, MongoDB, HTML, CSS, and Tailwind CSS.</p>
-          <p class="body-copy text-soft mb-4">I completed a Web Development certification at ITTHUB Institute (Jan 2024 – July 2024) and continue sharpening production frontend skills through internship work and live client-facing projects.</p>
+          <p class="body-copy text-soft mb-4">I completed a Web Development certification at ITTHUB Institute (Jan 2026 – July 2026) and continue sharpening production frontend skills through internship work and live client-facing projects.</p>
           <p class="body-copy text-soft mb-7">I’m looking for full-time or freelance opportunities where I can ship clean UI, reliable APIs, and practical business solutions.</p>
           <div class="flex flex-wrap gap-3">
             <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold btn-primary hover:-translate-y-1 transition"><i class="fas fa-briefcase"></i> View Projects</a>
@@ -599,12 +615,12 @@
       <div class="max-w-3xl mx-auto" data-aos="fade-up">
         <article class="glass-light card-glow rounded-3xl overflow-hidden">
           <a href="certificate-itthub.png" target="_blank" rel="noopener" class="block bg-[#eef1f4]">
-            <img src="certificate-itthub.png?v=20261203d" alt="ITTHUB Certificate of Achievement in Web Development awarded to Maaz Bin Haseeb" class="w-full h-auto" loading="lazy" />
+            <img src="certificate-itthub.png?v=20261203real" alt="ITTHUB Certificate of Achievement in Web Development awarded to Maaz Bin Haseeb" class="w-full h-auto" loading="lazy" />
           </a>
           <div class="p-6 sm:p-8">
             <h3 class="card-title text-xl sm:text-2xl mb-2">Web Development — ITTHUB</h3>
             <p class="body-copy text-soft mb-3">Certificate of Achievement for successfully completing the Web Development program at ITTHUB Institute, Gujrat, Pakistan.</p>
-            <p class="text-sm font-semibold text-accent tracking-wide">Jan 2024 — July 2024</p>
+            <p class="text-sm font-semibold text-accent tracking-wide">Jan 2026 — July 2026</p>
           </div>
         </article>
       </div>
@@ -761,7 +777,7 @@
 
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script>
-    const ASSET_VERSION = '20261203e';
+    const ASSET_VERSION = '20261203f';
     const asset = (file) => `${file}?v=${ASSET_VERSION}`;
     const CONTACT_CONFIG = { url: '/api/contact' };
 
@@ -823,7 +839,13 @@
     const projects = [
       {
         title: 'Aspira College Website',
-        desc: 'A modern and responsive educational website for Aspira College focused on professional branding, admissions-ready presentation, clear navigation, and an engaging student-facing experience.',
+        desc: 'A modern and responsive educational website for Aspira College focused on professional branding, admissions presentation, and a clear student-facing experience.',
+        points: [
+          'Homepage hero, programs, campus, and contact sections designed for admissions conversion',
+          'Responsive layout optimized for mobile, tablet, and desktop browsing',
+          'Clean navigation and content hierarchy for students and parents',
+          'Deployed as a live public college website on Vercel',
+        ],
         tech: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
         image: 'cms-home.png',
         imageAlt: 'Aspira College website homepage',
@@ -832,7 +854,13 @@
       },
       {
         title: 'Qafas360 — Prison Management System',
-        desc: 'A comprehensive prison management web system for Pakistan designed for structured operations, records handling, and a modern administrative interface.',
+        desc: 'A comprehensive prison management web system for Pakistan built for structured operations, records handling, and administrative workflows.',
+        points: [
+          'Operations-focused interface for prison management and record workflows',
+          'Full-stack MERN architecture with secure admin-oriented modules',
+          'Designed for real institutional use cases in Pakistan',
+          'Live deployment for demonstration and product presentation',
+        ],
         tech: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
         image: 'qafas-360.png',
         imageAlt: 'Qafas360 prison management system screenshot',
@@ -841,7 +869,13 @@
       },
       {
         title: 'Afia Bakes',
-        desc: 'A bakery e-commerce website with collection browsing, promotional sections, customer testimonials, and a clean responsive shopping experience for celebration orders.',
+        desc: 'A bakery e-commerce website with collection browsing, promotions, testimonials, and a clean shopping experience for celebration orders.',
+        points: [
+          'Product collections for cakes, cupcakes, donuts, and gift boxes',
+          'Promotional sections for discounts, delivery, and gift wrapping',
+          'Customer testimonials and brand storytelling for trust building',
+          'Responsive storefront experience deployed on Vercel',
+        ],
         tech: ['React', 'JavaScript', 'MERN', 'Vercel'],
         image: 'afia-bakes.png',
         imageAlt: 'Afia Bakes bakery website homepage',
@@ -850,7 +884,13 @@
       },
       {
         title: 'LabNex Admin Portal',
-        desc: 'Frontend internship project for LabNex LIMS — an admin portal dashboard focused on laboratory operations, staff workflows, KPIs, and reporting visibility.',
+        desc: 'Frontend internship work on LabNex LIMS — building admin dashboard screens for laboratory operations, staff workflows, KPIs, and reporting.',
+        points: [
+          'Working on Next.js admin portal UI for Laboratory Information Management',
+          'Improving dashboard clarity for operations, activity, and reporting views',
+          'Building reusable React components for production healthcare/lab workflows',
+          'Collaborating in a multi-module LIMS environment (admin/staff portals)',
+        ],
         tech: ['Next.js', 'React', 'Admin UI', 'LIMS'],
         image: 'labnex-dashboard.jpg',
         imageAlt: 'LabNex admin portal dashboard',
@@ -873,16 +913,18 @@
         ? `<a href="${p.liveUrl}" target="_blank" rel="noopener" class="project-card-media block" title="Open live demo"><img src="${asset(p.image)}" alt="${p.imageAlt}" loading="lazy" decoding="async" /></a>`
         : `<div class="project-card-media"><img src="${asset(p.image)}" alt="${p.imageAlt}" loading="lazy" decoding="async" /></div>`;
       const badge = p.badge
-        ? `<span class="inline-flex items-center px-2.5 py-1 rounded-full text-[0.68rem] font-semibold tracking-[0.16em] uppercase bg-accent/15 border border-accent/30 text-accent mb-3">${p.badge}</span>`
+        ? `<span class="inline-flex items-center px-2.5 py-1 rounded-md text-[0.68rem] font-semibold tracking-[0.14em] uppercase bg-accent/15 border border-accent/30 text-accent mb-3">${p.badge}</span>`
         : '';
+      const points = (p.points || []).map(item => `<li>${item}</li>`).join('');
       const actions = [actionButton(p.liveUrl, 'Live Demo', 'fas fa-arrow-up-right-from-square', true), actionButton(p.githubUrl, 'GitHub', 'fab fa-github')].filter(Boolean).join('');
       return `
-      <article class="project-card card-glow" data-aos="fade-up">
+      <article class="project-card" data-aos="fade-up">
         ${media}
         <div class="project-card-body">
           ${badge}
           <h3 class="card-title text-xl sm:text-2xl text-white mb-2">${p.title}</h3>
-          <p class="text-white/65 text-sm sm:text-[0.95rem] leading-relaxed">${p.desc}</p>
+          <p class="text-white/70 text-sm sm:text-[0.95rem] leading-relaxed">${p.desc}</p>
+          <ul class="project-points">${points}</ul>
           <div class="project-tech">
             ${p.tech.map(t => `<span>${t}</span>`).join('')}
           </div>
