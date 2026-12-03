@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -21,15 +21,15 @@
       theme: {
         extend: {
           fontFamily: {
-            display: ['Syne', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
             body: ['Outfit', 'sans-serif'],
           },
           colors: {
-            deep: '#070b10',
-            ink: '#0c1219',
-            accent: '#0d9488',
-            accent2: '#14b8a6',
-            navy: '#101820',
+            deep: '#000000',
+            ink: '#0a0a0a',
+            accent: '#e11d2e',
+            accent2: '#f43f5e',
+            navy: '#14080a',
           },
         },
       },
@@ -37,14 +37,14 @@
   </script>
   <style>
     :root {
-      --accent: #0d9488;
-      --accent-soft: #2dd4bf;
-      --accent-deep: #115e59;
+      --accent: #e11d2e;
+      --accent-soft: #fb7185;
+      --accent-deep: #7f0d18;
     }
     body {
       font-family: 'Outfit', sans-serif;
-      color: #e8eef2;
-      background: #070b10;
+      color: #f3f0f0;
+      background: #000000;
       font-size: 1.05rem;
       line-height: 1.65;
       letter-spacing: 0.01em;
@@ -52,8 +52,9 @@
       text-rendering: optimizeLegibility;
     }
     .font-display {
-      letter-spacing: -0.03em;
-      line-height: 1.1;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
     }
     .section-kicker {
       display: inline-block;
@@ -62,12 +63,12 @@
       font-weight: 600;
       letter-spacing: 0.28em;
       text-transform: uppercase;
-      color: #0d9488;
+      color: #e11d2e;
     }
     .section-title {
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      letter-spacing: -0.035em;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      letter-spacing: -0.015em;
       line-height: 1.08;
     }
     .section-lead {
@@ -83,7 +84,7 @@
       font-weight: 400;
     }
     .card-title {
-      font-family: 'Syne', sans-serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1.2;
@@ -100,10 +101,10 @@
       inset: 0;
       z-index: -2;
       background:
-        radial-gradient(ellipse 70% 50% at 6% 10%, rgba(13, 148, 136, 0.22), transparent 58%),
-        radial-gradient(ellipse 55% 40% at 94% 6%, rgba(15, 118, 110, 0.20), transparent 52%),
-        radial-gradient(ellipse 50% 45% at 75% 95%, rgba(7, 11, 16, 0.9), transparent 55%),
-        linear-gradient(165deg, #070b10 0%, #0c1219 42%, #081016 100%);
+        radial-gradient(ellipse 70% 50% at 6% 10%, rgba(225, 29, 46, 0.22), transparent 58%),
+        radial-gradient(ellipse 55% 40% at 94% 6%, rgba(127, 13, 24, 0.28), transparent 52%),
+        radial-gradient(ellipse 50% 45% at 75% 95%, rgba(0, 0, 0, 0.92), transparent 55%),
+        linear-gradient(165deg, #000000 0%, #0a0506 45%, #050203 100%);
     }
     body::after {
       content: '';
@@ -111,66 +112,66 @@
       inset: 0;
       z-index: -1;
       background-image:
-        linear-gradient(rgba(13,148,136,.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(13,148,136,.035) 1px, transparent 1px);
+        linear-gradient(rgba(225,29,46,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(225,29,46,.04) 1px, transparent 1px);
       background-size: 72px 72px;
       mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
       pointer-events: none;
     }
     .glass {
-      background: linear-gradient(180deg, rgba(13,148,136,.10), rgba(0,0,0,.72));
-      border: 1px solid rgba(20,184,166,.20);
+      background: linear-gradient(180deg, rgba(225,29,46,.10), rgba(0,0,0,.72));
+      border: 1px solid rgba(244,63,94,.22);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       box-shadow:
-        inset 0 1px 0 rgba(45,212,191,.08),
+        inset 0 1px 0 rgba(251,113,133,.10),
         0 20px 50px rgba(0,0,0,.65);
     }
     .section-blue {
       background:
-        linear-gradient(180deg, rgba(10,20,24,.95), rgba(0,0,0,.55)),
-        radial-gradient(ellipse 60% 70% at 90% 20%, rgba(13,148,136,.28), transparent 65%);
-      border-block: 1px solid rgba(13,148,136,.16);
+        linear-gradient(180deg, rgba(12,4,6,.96), rgba(0,0,0,.55)),
+        radial-gradient(ellipse 60% 70% at 90% 20%, rgba(225,29,46,.26), transparent 65%);
+      border-block: 1px solid rgba(225,29,46,.18);
     }
     .section-light {
       background:
-        linear-gradient(180deg, #f4f8f7 0%, #eaf3f1 55%, #e4efec 100%);
-      color: #0f1a1c;
+        linear-gradient(180deg, #f7f4f2 0%, #f0ebe8 55%, #ebe4e0 100%);
+      color: #1a1212;
     }
     .section-light h2,
     .section-light .section-title,
     .section-light .glass-light h3,
     .section-light .glass-light .font-display,
     .section-light .glass-light .card-title {
-      color: #0a1416;
+      color: #140c0c;
     }
     .section-light .muted,
     .section-light .text-soft,
     .section-light .section-lead,
     .section-light .glass-light .body-copy,
     .section-light .glass-light .card-desc {
-      color: #4a5c60;
+      color: #6b5757;
     }
     .section-light .section-kicker {
-      color: #0d9488;
+      color: #e11d2e;
     }
     .section-light .glass-light {
       background: #ffffff;
-      border: 1px solid rgba(13,148,136,.14);
-      box-shadow: 0 18px 40px rgba(15, 80, 70, 0.08);
+      border: 1px solid rgba(225,29,46,.14);
+      box-shadow: 0 18px 40px rgba(80, 15, 20, 0.08);
     }
     .section-light .glass-light.card-glow:hover {
-      border-color: rgba(13, 148, 136, 0.45);
+      border-color: rgba(225, 29, 46, 0.45);
       background: #ffffff;
       box-shadow:
-        calc((var(--mx-n, 0.5) - 0.5) * 28px) calc((var(--my-n, 0.5) - 0.5) * 28px) 36px rgba(13, 148, 136, 0.28),
-        0 18px 40px rgba(15, 80, 70, 0.1);
+        calc((var(--mx-n, 0.5) - 0.5) * 28px) calc((var(--my-n, 0.5) - 0.5) * 28px) 36px rgba(225, 29, 46, 0.28),
+        0 18px 40px rgba(80, 15, 20, 0.1);
     }
     .section-light .glass-light.card-glow::before {
       background: radial-gradient(
         160px circle at var(--mx, 50%) var(--my, 50%),
-        rgba(13, 148, 136, 0.95),
-        rgba(13, 148, 136, 0.35) 28%,
+        rgba(225, 29, 46, 0.95),
+        rgba(225, 29, 46, 0.35) 28%,
         transparent 58%
       );
     }
@@ -182,27 +183,27 @@
     }
     .hero-frame {
       animation: morph 10s ease-in-out infinite;
-      box-shadow: 0 0 0 1px rgba(13,148,136,.4), 0 25px 60px rgba(0,0,0,.7);
+      box-shadow: 0 0 0 1px rgba(225,29,46,.42), 0 25px 60px rgba(0,0,0,.7);
     }
     @keyframes morph {
       0%, 100% { border-radius: 36% 64% 52% 48% / 42% 38% 62% 58%; }
       50% { border-radius: 58% 42% 38% 62% / 48% 56% 44% 52%; }
     }
     .gradient-text {
-      background: linear-gradient(120deg, #ffffff 8%, #5eead4 48%, #0d9488 100%);
+      background: linear-gradient(120deg, #ffffff 8%, #fb7185 48%, #e11d2e 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #14b8a6, #115e59);
+      background: linear-gradient(135deg, #e11d2e, #7f0d18);
       color: #fff;
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
     }
     .btn-primary:hover { filter: brightness(1.1); }
     .nav-scrolled {
-      background: rgba(7,11,16,.9);
-      border-bottom: 1px solid rgba(13,148,136,.22);
+      background: rgba(0,0,0,.9);
+      border-bottom: 1px solid rgba(225,29,46,.24);
       backdrop-filter: blur(20px);
     }
     #navMenu.open { display: flex !important; }
@@ -218,7 +219,7 @@
         padding: 0.75rem;
         border-radius: 1.25rem;
         background: rgba(0, 0, 0, 0.96);
-        border: 1px solid rgba(13, 148, 136, 0.24);
+        border: 1px solid rgba(225, 29, 46, 0.24);
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
         box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
@@ -232,9 +233,9 @@
     }
     .about-cutout {
       background: #ffffff;
-      border: 1px solid rgba(13,148,136,.14);
+      border: 1px solid rgba(225,29,46,.14);
       border-radius: 1.75rem;
-      box-shadow: 0 18px 40px rgba(15, 80, 70, 0.08);
+      box-shadow: 0 18px 40px rgba(80, 15, 20, 0.08);
       display: flex;
       align-items: flex-end;
       justify-content: center;
@@ -265,8 +266,8 @@
       padding: 1.5px;
       background: radial-gradient(
         160px circle at var(--mx) var(--my),
-        rgba(153, 246, 228, 0.95),
-        rgba(20, 184, 166, 0.55) 28%,
+        rgba(254, 202, 202, 0.95),
+        rgba(244, 63, 94, 0.55) 28%,
         transparent 58%
       );
       -webkit-mask:
@@ -290,9 +291,9 @@
     }
     .card-glow:hover {
       transform: translateY(-8px);
-      border-color: rgba(45, 212, 191, 0.55);
+      border-color: rgba(251, 113, 133, 0.55);
       box-shadow:
-        calc((var(--mx-n) - 0.5) * 32px) calc((var(--my-n) - 0.5) * 32px) 40px rgba(20, 184, 166, 0.35),
+        calc((var(--mx-n) - 0.5) * 32px) calc((var(--my-n) - 0.5) * 32px) 40px rgba(225, 29, 46, 0.35),
         0 24px 60px rgba(0, 0, 0, 0.55);
     }
     .card-glow:hover::before { opacity: 1; }
@@ -324,8 +325,8 @@
       padding: 2px;
       background: radial-gradient(
         180px circle at var(--mx) var(--my),
-        #99f6e4 0%,
-        #0d9488 32%,
+        #fecaca 0%,
+        #e11d2e 32%,
         transparent 62%
       );
       -webkit-mask:
@@ -340,10 +341,10 @@
     }
     .img-card-glow:hover {
       transform: translateY(-6px) scale(1.015);
-      border-color: rgba(153, 246, 228, 0.85) !important;
+      border-color: rgba(254, 202, 202, 0.85) !important;
       box-shadow:
-        calc((var(--mx-n) - 0.5) * 40px) calc((var(--my-n) - 0.5) * 40px) 48px rgba(20, 184, 166, 0.55),
-        0 0 0 1px rgba(153, 246, 228, 0.45),
+        calc((var(--mx-n) - 0.5) * 40px) calc((var(--my-n) - 0.5) * 40px) 48px rgba(244, 63, 94, 0.55),
+        0 0 0 1px rgba(254, 202, 202, 0.45),
         0 22px 45px rgba(0, 0, 0, 0.55);
     }
     .img-card-glow:hover::before { opacity: 1; }
@@ -372,9 +373,9 @@
       border-radius: 999px;
       font-size: 0.86rem;
       font-weight: 500;
-      color: #e8eef2;
-      background: rgba(13, 148, 136, 0.18);
-      border: 1px solid rgba(20, 184, 166, 0.22);
+      color: #f3f0f0;
+      background: rgba(225, 29, 46, 0.18);
+      border: 1px solid rgba(244, 63, 94, 0.22);
     }
     .project-card {
       display: flex;
@@ -382,19 +383,19 @@
       height: 100%;
       overflow: hidden;
       border-radius: 1rem;
-      background: #0b1216;
+      background: #0d0708;
       border: 1px solid rgba(255,255,255,0.1);
-      color: #e8eef2;
+      color: #f3f0f0;
       transition: border-color .25s ease;
     }
     .project-card:hover {
-      border-color: rgba(45, 212, 191, 0.35);
+      border-color: rgba(251, 113, 133, 0.35);
     }
     .project-card-media {
       position: relative;
       max-height: 160px;
       overflow: hidden;
-      background: #0a1014;
+      background: #090506;
       border-bottom: 1px solid rgba(255,255,255,0.08);
     }
     .project-card-media img {
@@ -420,7 +421,7 @@
     .project-points li {
       position: relative;
       padding-left: 1rem;
-      color: rgba(232,238,242,0.72);
+      color: rgba(243,240,240,0.72);
       font-size: 0.86rem;
       line-height: 1.5;
     }
@@ -432,7 +433,7 @@
       width: 0.35rem;
       height: 0.35rem;
       border-radius: 50%;
-      background: #14b8a6;
+      background: #e11d2e;
     }
     .project-tech {
       display: flex;
@@ -445,9 +446,9 @@
       font-weight: 500;
       padding: 0.3rem 0.65rem;
       border-radius: 0.4rem;
-      color: #99f6e4;
-      background: rgba(13, 148, 136, 0.14);
-      border: 1px solid rgba(13, 148, 136, 0.24);
+      color: #fecaca;
+      background: rgba(225, 29, 46, 0.14);
+      border: 1px solid rgba(225, 29, 46, 0.24);
     }
     .project-actions {
       display: flex;
@@ -464,11 +465,11 @@
       display: flex;
       align-items: center;
       gap: 0.85rem;
-      color: rgba(232, 238, 242, 0.82);
+      color: rgba(243, 240, 240, 0.82);
       text-decoration: none;
       transition: color .2s ease;
     }
-    .contact-link:hover { color: #99f6e4; }
+    .contact-link:hover { color: #fecaca; }
   </style>
 </head>
 <body class="overflow-x-hidden">
@@ -494,8 +495,8 @@
 
   <!-- Hero -->
   <section id="home" class="min-h-screen grid place-items-center relative overflow-hidden pt-28 pb-20 px-4">
-    <div class="hero-glow absolute w-[420px] h-[420px] rounded-full blur-[90px] opacity-25 bg-[#115e59] top-[10%] -left-[5%] pointer-events-none"></div>
-    <div class="hero-glow two absolute w-[380px] h-[380px] rounded-full blur-[100px] opacity-20 bg-[#0d9488] bottom-[5%] -right-[8%] pointer-events-none"></div>
+    <div class="hero-glow absolute w-[420px] h-[420px] rounded-full blur-[90px] opacity-25 bg-[#7f0d18] top-[10%] -left-[5%] pointer-events-none"></div>
+    <div class="hero-glow two absolute w-[380px] h-[380px] rounded-full blur-[100px] opacity-20 bg-[#e11d2e] bottom-[5%] -right-[8%] pointer-events-none"></div>
     <div class="max-w-6xl w-full grid lg:grid-cols-[1.15fr_0.85fr] gap-12 items-center">
       <div data-aos="fade-right">
         <p class="section-kicker text-accent2 mb-4 tracking-[0.32em]">Open to Work</p>
@@ -515,8 +516,8 @@
         </div>
       </div>
       <div class="justify-self-center lg:justify-self-end order-first lg:order-none" data-aos="zoom-in">
-        <div class="hero-frame w-72 sm:w-80 aspect-square p-2.5 bg-gradient-to-br from-[#14b8a6]/40 via-[#115e59]/50 to-black">
-          <img src="profile.jpg" alt="Maaz Mehar, Full-Stack MERN Developer" class="w-full h-full object-cover rounded-[inherit]" onerror="this.src='https://ui-avatars.com/api/?name=Maaz+Mehar&background=115e59&color=e8eef2&size=400'" />
+        <div class="hero-frame w-72 sm:w-80 aspect-square p-2.5 bg-gradient-to-br from-[#e11d2e]/45 via-[#7f0d18]/55 to-black">
+          <img src="profile.jpg" alt="Maaz Mehar, Full-Stack MERN Developer" class="w-full h-full object-cover rounded-[inherit]" onerror="this.src='https://ui-avatars.com/api/?name=Maaz+Mehar&background=7f0d18&color=f3f0f0&size=400'" />
         </div>
       </div>
     </div>
@@ -537,13 +538,13 @@
         <div class="glass-light card-glow rounded-3xl p-8 lg:p-10" data-aos="fade-left">
           <p class="section-kicker mb-3">Intro</p>
           <h3 class="card-title text-2xl sm:text-3xl mb-5">Who I Am</h3>
-          <p class="body-copy text-soft mb-4">I’m <strong class="text-[#0f1a1c] font-semibold">Maaz Mehar</strong>, a Full-Stack MERN Developer and Web Designer. As a <strong class="text-[#0f1a1c] font-semibold">Frontend Intern at LabNex</strong>, I work on a Laboratory Information Management System across the Admin, Staff, and Patient portals.</p>
+          <p class="body-copy text-soft mb-4">I’m <strong class="text-[#1a1212] font-semibold">Maaz Mehar</strong>, a Full-Stack MERN Developer and Web Designer. As a <strong class="text-[#1a1212] font-semibold">Frontend Intern at LabNex</strong>, I work on a Laboratory Information Management System across the Admin, Staff, and Patient portals.</p>
           <p class="body-copy text-soft mb-4">I’ve shipped live products including Aspira College, Qafas360 Prison Management System, and Afia Bakes. Day to day I use React, Next.js, JavaScript, Node.js, Express.js, MongoDB, HTML, CSS, and Tailwind CSS.</p>
           <p class="body-copy text-soft mb-4">I hold a Web Development certificate from ITTHUB Institute (Jan 2026 – July 2026) and keep growing through internship work and client-facing projects.</p>
           <p class="body-copy text-soft mb-7">I’m open to full-time and freelance roles where I can deliver clean UI, solid APIs, and practical business software.</p>
           <div class="flex flex-wrap gap-3">
             <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold btn-primary hover:-translate-y-1 transition"><i class="fas fa-briefcase"></i> View Projects</a>
-            <a href="#internship" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold border border-[rgba(13,148,136,.28)] text-[#0f1a1c] hover:-translate-y-1 transition">LabNex Internship</a>
+            <a href="#internship" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold border border-[rgba(225,29,46,.26)] text-[#1a1212] hover:-translate-y-1 transition">LabNex Internship</a>
           </div>
         </div>
       </div>
@@ -634,7 +635,7 @@
       </div>
       <div class="max-w-3xl mx-auto" data-aos="fade-up">
         <article class="glass-light card-glow rounded-3xl overflow-hidden">
-          <a href="certificate-itthub.png" target="_blank" rel="noopener" class="block bg-[#eef4f3]">
+          <a href="certificate-itthub.png" target="_blank" rel="noopener" class="block bg-[#f3ecec]">
             <img src="certificate-itthub.png?v=20261203real" alt="ITTHUB Certificate of Achievement in Web Development awarded to Maaz Bin Haseeb" class="w-full h-auto" loading="lazy" />
           </a>
           <div class="p-6 sm:p-8">
@@ -694,15 +695,15 @@
           <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Featured Projects</p>
         </div>
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
-          <h3 class="card-title text-lg sm:text-xl text-[#0f1a1c] mt-1">MERN Stack</h3>
+          <h3 class="card-title text-lg sm:text-xl text-[#1a1212] mt-1">MERN Stack</h3>
           <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Development</p>
         </div>
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
-          <h3 class="card-title text-lg sm:text-xl text-[#0f1a1c] mt-1">LabNex</h3>
+          <h3 class="card-title text-lg sm:text-xl text-[#1a1212] mt-1">LabNex</h3>
           <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Internship</p>
         </div>
         <div class="glass-light card-glow rounded-3xl p-7 text-center" data-aos="fade-up">
-          <h3 class="card-title text-lg sm:text-xl text-[#0f1a1c] mt-1">ITTHUB</h3>
+          <h3 class="card-title text-lg sm:text-xl text-[#1a1212] mt-1">ITTHUB</h3>
           <p class="card-desc text-soft mt-2.5 font-medium tracking-wide uppercase text-[0.7rem] !opacity-100" style="letter-spacing:0.18em">Certified</p>
         </div>
       </div>
@@ -797,7 +798,7 @@
 
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script>
-    const ASSET_VERSION = '20261203g';
+    const ASSET_VERSION = '20261203h';
     const asset = (file) => `${file}?v=${ASSET_VERSION}`;
     const CONTACT_CONFIG = { url: '/api/contact' };
 
@@ -810,7 +811,7 @@
           { icon: 'fab fa-js', color: '#f7df1e', name: 'JavaScript' },
           { icon: 'fab fa-react', color: '#61dbfb', name: 'React.js' },
           { icon: 'fas fa-wind', color: '#38bdf8', name: 'Tailwind CSS' },
-          { icon: 'fas fa-mobile-screen', color: '#99f6e4', name: 'Responsive Web Design' },
+          { icon: 'fas fa-mobile-screen', color: '#fecaca', name: 'Responsive Web Design' },
           { icon: 'fas fa-cube', color: '#ffffff', name: 'Next.js' },
         ],
       },
@@ -819,7 +820,7 @@
         items: [
           { icon: 'fab fa-node-js', color: '#3c873a', name: 'Node.js' },
           { icon: 'fas fa-server', color: '#3ecfbf', name: 'Express.js' },
-          { icon: 'fas fa-code', color: '#2dd4bf', name: 'REST APIs' },
+          { icon: 'fas fa-code', color: '#fb7185', name: 'REST APIs' },
           { icon: 'fas fa-shield-halved', color: '#f59e0b', name: 'JWT Authentication' },
         ],
       },
